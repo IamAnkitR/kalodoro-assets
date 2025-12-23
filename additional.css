@@ -1,0 +1,257 @@
+.col-1 {
+  -ms-flex: 0 0 100%;
+  flex: 0 0 100%;
+  max-width: 100%;
+  /*position: absolute;*/
+}
+
+.col-2 {
+  -ms-flex: 0 0 100%;
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
+.col-md-6 {
+  max-width: 100%;
+  flex: 3;
+}
+
+.col-lg-6 {
+  max-width: 100%;
+  flex: 4;
+}
+
+.u-column1 {
+  position: absolute;
+}
+
+.woocommerce ul.products li.product a img {
+  width: -webkit-fill-available;
+  height: 350px;
+  margin: auto;
+  object-fit: cover;
+  box-shadow: none;
+}
+
+.woocommerce .shop-toolbar .toolbar-control li:last-child {
+  padding-right: 0;
+  border-right: none;
+  display: none;
+}
+
+@media only screen and (max-width: 712px) {
+  ul.products li.product {
+    width: 50% !important;
+    padding: 10px !important;
+  }
+}
+
+@media only screen and (max-width: 712px) {
+  .col-md-6 {
+    max-width: 100%;
+    flex: none;
+    font-size: 8px;
+    text-align: center;
+  }
+}
+
+.page-header {
+  display: none;
+}
+
+/* ===============================
+   Kalodoro Custom Footer
+================================ */
+
+.kalodoro-footer-bg {
+  background: url("/wp-content/themes/sober/images/svg/footer-bg.svg") no-repeat
+    center bottom;
+  background-size: contain;
+  min-height: 810px;
+  background-color: #e7b89a;
+  position: relative;
+}
+.kalodoro-footer-bg::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 220px;
+
+  background: linear-gradient(
+    to bottom,
+    #e7b89a 0%,
+    rgba(231, 184, 154, 0.85) 30%,
+    rgba(231, 184, 154, 0.55) 55%,
+    rgba(231, 184, 154, 0) 100%
+  );
+
+  pointer-events: none;
+  z-index: 1;
+}
+
+.kalodoro-footer {
+  font-family: inherit;
+  color: #4a2e1f;
+}
+
+/* -------------------------------
+   TOP SOLID SECTION
+-------------------------------- */
+.kalodoro-footer-top {
+  background: linear-gradient(to bottom, #dda988 0%, #e7b89a 85%, #e7b89a 100%);
+  text-align: center;
+}
+
+/* -------------------------------
+   NEWSLETTER VECTOR WRAP
+-------------------------------- */
+.newsletter-vector-wrap {
+  background: url("/wp-content/themes/sober/images/footer-vector.png") no-repeat
+    center center;
+  background-size: contain;
+  max-width: 760px;
+  margin: 0 auto 50px;
+  padding: 30px 60px;
+}
+
+.kalodoro-newsletter-content {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.kalodoro-newsletter-content h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 4px;
+}
+
+.kalodoro-newsletter-content p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.kalodoro-newsletter-content a {
+  color: #4a2e1f;
+  text-decoration: underline;
+}
+
+/* -------------------------------
+   MC4WP FORM STYLING
+-------------------------------- */
+.kalodoro-newsletter-form input[type="email"] {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #4a2e1f;
+  background: transparent;
+  padding: 10px;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.kalodoro-newsletter-form input[type="submit"] {
+  background: transparent;
+  border: 1px solid #c4a24c;
+  color: #c4a24c;
+  padding: 8px 22px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* -------------------------------
+   FOOTER LINKS
+-------------------------------- */
+.kalodoro-footer-links {
+  text-align: center;
+}
+
+.footer-top-links a {
+  margin: 0 14px;
+  font-weight: 600;
+  font-size: 24px;
+  color: #3d2418;
+}
+
+.kalodoro-footer-links h4 {
+  margin: 26px 0 16px;
+  font-size: 18px;
+}
+
+.footer-bottom-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+}
+
+.footer-bottom-links a {
+  font-size: 14px;
+  color: #5a3a2a;
+}
+
+.kalodoro-footer-links h4 {
+  font-weight: bold;
+}
+/* -------------------------------
+   MOBILE TUNING
+-------------------------------- */
+
+@media (max-width: 768px) {
+  .newsletter-vector-wrap {
+    background-image: url("/wp-content/themes/sober/images/footer-vector-mobile.png");
+    background-size: contain;
+  }
+
+  .kalodoro-footer-bg {
+    min-height: 220px;
+    background-position: center top;
+    background-size: cover;
+  }
+
+  .kalodoro-newsletter-content p {
+    font-size: 10px;
+  }
+  .kalodoro-newsletter-content h2 {
+    font-size: 20px;
+  }
+  .footer-top-links a {
+    font-size: 20px;
+  }
+  .footer-bottom-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 20px;
+    max-width: 320px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .footer-bottom-links a {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  /* Explicit mobile order */
+  .footer-bottom-links a[href="/shipping-policy"] {
+    order: 1;
+  }
+
+  .footer-bottom-links a[href="/track-order"] {
+    order: 2;
+  }
+
+  .footer-bottom-links a[href="/terms-conditions"] {
+    order: 3;
+  }
+
+  .footer-bottom-links a[href="/privacy-policy"] {
+    order: 4;
+  }
+
+  .footer-bottom-links a[href="/refund-return-exchange"] {
+    order: 5;
+    grid-column: 1 / -1; /* full width */
+  }
+}
